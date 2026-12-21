@@ -37,7 +37,7 @@ def find_corners(graph):
 
 
 def link(into, pos, start, end, edge_type):
-    """Store the edge (start, end, edge_type) and fill in 
+    """Store the edge (start, end, edge_type) and fill in
     whichever coordinate is missing."""
     into[end][edge_type] = start
     dx, dy = DIR[edge_type]
@@ -51,7 +51,7 @@ def link(into, pos, start, end, edge_type):
 
 
 def walk_border(graph, corners, start, x_nb, y_nb):
-    """Walk both sides of the border at the same time 
+    """Walk both sides of the border at the same time
     and store every border edge,
     plus the edge between each border light and the inner light next to it."""
     into = defaultdict(dict)
